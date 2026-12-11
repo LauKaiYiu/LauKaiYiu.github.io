@@ -48,7 +48,6 @@ plugins:
 
 author:
   name   : "LAU, Kai Yiu"
-  avatar : "/assets/images/bio-photo.jpg"
   bio    : "Final Year BBA (Accounting & Finance) Student at the University of Hong Kong"
   links:
     - label: "Email"

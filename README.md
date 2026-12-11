@@ -18,5 +18,5 @@ Using patent, accounting, and stock return data from U.S. listed firms, this pro
 ## Connect
 
 - LinkedIn: https://www.linkedin.com/feed/
-- GitHub: 
+- GitHub: https://github.com/LauKaiYiu
 - Email: kaiyiu1215@gmail.com

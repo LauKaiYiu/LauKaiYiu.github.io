@@ -67,6 +67,6 @@ author_profile: false
 
 **Certifications:** Bloomberg Market Concepts (BMC) Certificate
 
-**Programming:** R ([Corporate Innovation and Stock Returns](https://YOUR-GITHUB-USERNAME.github.io/YOUR-PROJECT-REPO/)) · C++
+**Programming:** R ([Corporate Innovation and Stock Returns](https://laukaiyiu.github.io/Corporate-Innovation-and-Stock-Returns-Evidence-from-US-Patents/)) · C++
 
 **Analytics:** Bloomberg Terminal · Excel · VBA · SQL

@@ -56,7 +56,7 @@ author:
       url: "mailto:kaiyiu1215@gmail.com"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/YOUR-GITHUB-USERNAME"
+      url: "https://github.com/LauKaiYiu"
 
 footer:
   links:
@@ -65,7 +65,7 @@ footer:
       url: "mailto:kaiyiu1215@gmail.com"
     - label: "GitHub"
       icon: "fab fa-fw fa-github"
-      url: "https://github.com/YOUR-GITHUB-USERNAME"
+      url: "https://github.com/LauKaiYiu"
 
 defaults:
   # _posts

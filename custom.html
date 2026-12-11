@@ -1,0 +1,23 @@
+<style>
+  /* 1. Force the entire sidebar container to stay 100% visible */
+  .sidebar {
+    opacity: 1 !important;
+  }
+
+  /* 2. Ensure the profile picture doesn't have its own fade effect */
+  .author__avatar img,
+  img.author__avatar {
+    opacity: 1 !important;
+    filter: grayscale(0%) !important;
+    -webkit-filter: grayscale(0%) !important;
+  }
+
+  /* 3. Force all links and text inside the sidebar to stay solid */
+  .sidebar *,
+  .sidebar a,
+  .sidebar p,
+  .sidebar span,
+  .sidebar i {
+    opacity: 1 !important;
+  }
+</style>

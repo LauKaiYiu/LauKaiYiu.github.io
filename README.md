@@ -13,7 +13,7 @@ This website brings together my professional experience, academic projects, and 
 Using patent, accounting, and stock return data from U.S. listed firms, this project investigates whether the stock market fully values corporate innovation and the extent to which patent quality predicts future stock performance.
 
 📄 View Report:
-
+https://laukaiyiu.github.io/Corporate-Innovation-and-Stock-Returns-Evidence-from-US-Patents/
 
 ## Connect
 

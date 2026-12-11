@@ -5,7 +5,7 @@ permalink: /
 author_profile: true
 ---
 
-**Welcome to my portfolio.** I am a final-year BBA (Accounting & Finance) student at the University of Hong Kong, passionate about leveraging data and financial insights to drive audit, corporate finance, and investment decisions[cite: 5].
+**Welcome to my portfolio.** I am a final-year BBA (Accounting & Finance) student at the University of Hong Kong, passionate about leveraging data and financial insights to drive audit, corporate finance, and investment decisions.
 
 ### Areas of Interest
 I am actively seeking opportunities in the following areas:
